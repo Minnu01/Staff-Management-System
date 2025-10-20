@@ -1,0 +1,172 @@
+
+.teamlead-team-status-container {
+    padding: 25px;
+    max-width: 1400px;
+    margin: 30px auto;
+    background-color: #f7f9fc; /* Light background */
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+}
+
+.teamlead-team-status-container h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.error-message {
+    background-color: #ffcccc;
+    color: #cc0000;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    text-align: center;
+    border: 1px solid #ff9999;
+}
+
+.filters-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+.search-input,
+.status-filter {
+    padding: 12px 18px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    width: 300px; /* Adjust width as needed */
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.search-input:focus,
+.status-filter:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.team-status-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    background-color: #ffffff;
+}
+
+.team-status-table th,
+.team-status-table td {
+    border: 1px solid #e9ecef;
+    padding: 15px 20px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.team-status-table th {
+    background-color: #007bff; /* Primary blue for headers */
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+    white-space: nowrap; /* Prevent headers from wrapping too much */
+}
+
+.team-status-table tbody tr:nth-child(even) {
+    background-color: #f8fafd;
+}
+
+.team-status-table tbody tr:hover {
+    background-color: #e2f0ff; /* Lighter blue on hover */
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: white;
+    text-transform: capitalize;
+}
+
+.status-badge.status-pending {
+    background-color: #ffc107; /* Orange */
+    color: #343a40; /* Dark text for contrast */
+}
+
+.status-badge.status-in_progress {
+    background-color: #17a2b8; /* Cyan */
+}
+
+.status-badge.status-completed {
+    background-color: #28a745; /* Green */
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .teamlead-team-status-container {
+        padding: 20px;
+    }
+    .teamlead-team-status-container h2 {
+        font-size: 2rem;
+    }
+    .search-input,
+    .status-filter {
+        width: 100%; /* Full width on smaller screens */
+    }
+    .filters-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .team-status-table th,
+    .team-status-table td {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .teamlead-team-status-container {
+        margin: 15px auto;
+        padding: 15px;
+    }
+    .team-status-table thead {
+        display: none; /* Hide table headers on very small screens */
+    }
+    .team-status-table,
+    .team-status-table tbody,
+    .team-status-table tr,
+    .team-status-table td {
+        display: block; /* Make table elements act like block-level elements */
+        width: 100%;
+    }
+    .team-status-table tr {
+        margin-bottom: 15px;
+        border: 1px solid #e9ecef;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .team-status-table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+    .team-status-table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 15px;
+        width: calc(50% - 30px);
+        padding-right: 10px;
+        white-space: nowrap;
+        text-align: left;
+        font-weight: bold;
+        color: #333;
+    }
+    /* Add data-label attributes to your table cells for this to work */
+    /* Example: <td data-label="Task Title">{task.title}</td> */
+}

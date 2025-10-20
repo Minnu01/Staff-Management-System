@@ -1,0 +1,46 @@
+
+.staff-list-container {
+  padding: 20px;
+}
+
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.staff-table th, .staff-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.staff-table th {
+  background-color: #f2f2f2;
+}
+
+.filter-buttons {
+  margin-bottom: 15px;
+  margin-left: 30px;
+}
+.filter-buttons button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.filter-buttons button:hover {
+  background-color: #2980b9;
+}
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  min-width: 900px;
+  table-layout: fixed;
+  margin-left: 30px;
+}

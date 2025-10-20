@@ -1,0 +1,128 @@
+
+.staff-performance-container {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: #f0f8ff; 
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.staff-performance-container h2 {
+    text-align: center;
+    color: #2c3e50; 
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.info-message, .error-message {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.info-message {
+    background-color: #e0f2f7;
+    color: #007bff;
+    border: 1px solid #b3e5fc;
+}
+
+.error-message {
+    background-color: #ffe0e6; 
+    color: #cc3333;
+    border: 1px solid #ffb3bf;
+}
+
+.average-rating-box {
+    background-color: #ffffff;
+    border: 2px solid #4CAF50; 
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 30px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.average-rating-box h3 {
+    color: #4CAF50;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.percentage-score {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #28a745; 
+    margin: 0;
+    line-height: 1;
+    animation: pulse 1.5s infinite;
+}
+
+.average-rating-box .note {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-top: 10px;
+}
+
+.performance-reviews-list h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    border-bottom: 2px solid #c7d9ed;
+    padding-bottom: 10px;
+}
+
+.review-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease-in-out;
+}
+
+.review-card:hover {
+    transform: translateY(-3px);
+}
+
+.review-card p {
+    margin: 8px 0;
+    color: #444;
+    line-height: 1.6;
+}
+
+.review-card p strong {
+    color: #333;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+@media (max-width: 768px) {
+    .staff-performance-container {
+        padding: 15px;
+        margin: 10px;
+    }
+    .staff-performance-container h2 {
+        font-size: 1.8rem;
+    }
+    .percentage-score {
+        font-size: 3rem;
+    }
+    .average-rating-box {
+        padding: 20px;
+    }
+    .review-card {
+        padding: 15px;
+    }
+}

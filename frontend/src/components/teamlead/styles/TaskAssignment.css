@@ -1,0 +1,243 @@
+.task-assignment-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 20px auto;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.task-assignment-container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* --- Section Styling --- */
+.task-form-section,
+.staff-control-section,
+.tasks-list-section {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.task-form-section h3,
+.staff-control-section h3,
+.tasks-list-section h3 {
+  color: #555;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+/* --- New Task Form --- */
+.new-task-form .form-group {
+  margin-bottom: 15px;
+}
+
+.new-task-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #666;
+}
+
+.new-task-form input[type="text"],
+.new-task-form input[type="date"],
+.new-task-form textarea {
+  width: calc(100% - 20px); /* Adjust for padding */
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.new-task-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.create-task-btn {
+  background-color: #4CAF50; /* Green */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.create-task-btn:hover {
+  background-color: #45a049;
+}
+
+.staff-search-filter {
+  display: flex;
+  flex-wrap: wrap; /* Allows items to wrap on smaller screens */
+  gap: 20px;
+  align-items: flex-end; /* Aligns items to the bottom */
+  margin-bottom: 20px;
+}
+
+.staff-search-filter .search-input-group,
+.staff-search-filter .filter-dropdown-group {
+  flex: 1; /* Allows them to take up available space */
+  min-width: 200px; /* Minimum width before wrapping */
+}
+
+.staff-search-filter label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #666;
+}
+
+.staff-search-filter input[type="text"],
+.staff-search-filter select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.assign-task-btn {
+  background-color: #008CBA; /* Blue */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+  min-width: 100px; /* Ensure button has consistent width */
+}
+
+.assign-task-btn:hover {
+  background-color: #007bb5;
+}
+
+
+/* --- Tasks Table --- */
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.tasks-table th,
+.tasks-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.tasks-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  color: #333;
+}
+
+.tasks-table tr:nth-child(even) {
+  background-color: #f6f6f6;
+}
+
+.tasks-table tr:hover {
+  background-color: #e9e9e9;
+}
+
+.tasks-table .table-assign-btn {
+  background-color: #ff9800; /* Orange */
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+
+.tasks-table .table-assign-btn:hover {
+  background-color: #e68a00;
+}
+
+/* --- New styles for Task Assignment Modal/Section --- */
+.task-assignment-modal {
+  background-color: #eef7ee; /* Light green background */
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  margin-bottom: 30px;
+  border: 1px solid #d4edda; /* Green border */
+}
+
+.task-assignment-modal h3 {
+  color: #28a745; /* Darker green for heading */
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.5rem;
+}
+
+.filtered-staff-selection {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px dashed #ccc;
+}
+
+.filtered-staff-selection h4 {
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.staff-select-dropdown {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #008CBA; /* Blue border to stand out */
+  border-radius: 5px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  background-color: #f0f8ff; /* Light blue background */
+}
+
+.assignment-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.cancel-btn {
+  background-color: #dc3545; /* Red */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background-color: #c82333;
+}
+
+.error-message {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .staff-search-filter {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
